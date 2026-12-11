@@ -1,0 +1,131 @@
+* { 
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 70px 20px 40px;
+    background: rgb(255, 203, 173);
+    color: #242424;
+    font-family: Arial, sans-serif;
+}
+
+main {
+    width: 100%; max-width: 750px; margin: auto; 
+}
+
+.form, .result {
+    background: white;
+    border: 1px solid #333;
+    border-radius: 2rem;
+    box-shadow: 3px 3px 5px #494949;
+    overflow: hidden;
+}
+
+.block1 {
+    background: rgb(99, 115, 169); 
+    color: white; 
+    padding: 16px 30px;
+}
+
+h1 { 
+    margin: 0; 
+    font-size: 22px;
+}
+
+.fields {
+    padding: 25px 30px 10px;
+}
+
+.row { 
+       display: grid; 
+       grid-template-columns: 110px minmax(0, 1fr);
+       gap: 20px; 
+       align-items: center; 
+       margin-bottom: 14px; 
+}
+
+label { 
+    font-weight: bold; 
+}
+
+input, textarea { 
+  width: 100%;
+  border: 1px solid #888;
+  border-radius: 5px; 
+  padding: 10px;
+  font: inherit;
+}
+
+input:focus, textarea:focus {
+  outline: 2px solid #6373a9;
+  outline-offset: 2px; 
+}
+
+textarea {
+    display: block;
+    min-height: 150px;
+    margin-top: 10px; 
+    resize: vertical;
+}
+
+.hint {
+    color: #555;
+    font-size: 14px; 
+    line-height: 1.5;
+}
+
+.button-area { 
+    display: flex;
+    justify-content: flex-end;
+    padding: 10px 30px;
+}
+
+#sendButton {
+    background: rgb(197, 228, 129);
+    border: 1px solid #333; 
+    border-radius: 1rem; 
+    padding: 14px 30px; 
+    font: inherit;
+    cursor: pointer; 
+}
+
+#sendButton:hover { 
+    background: #b7d875;
+}
+
+#sendButton:disabled { 
+    opacity: .6; 
+    cursor: wait;
+}
+
+#status {
+    padding: 0 30px;
+    min-height: 20px; 
+    line-height: 1.5; 
+}
+
+.result { 
+    margin-top: 25px; 
+    padding: 25px 30px; 
+}
+
+h2 { 
+    margin-top: 0;
+}
+
+pre { white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      background: #f4f4f7;
+      padding: 15px;
+      border-radius: 8px;
+}
+
+@media (max-width: 520px) {
+    body { padding: 20px 12px; }
+    .fields, .result { padding: 20px; }
+    .row { grid-template-columns: 1fr; gap: 7px; }
+    .button-area { padding: 10px 20px; }
+    #sendButton { width: 100%; }
+}

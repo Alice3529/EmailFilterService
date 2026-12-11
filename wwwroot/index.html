@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Email filter</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <form id="emailForm" class="form">
+      <header class="block1"><h1>Email message</h1></header>
+      <div class="fields">
+        <div class="row">
+          <label for="from">From</label>
+          <input id="from" name="From" type="email" placeholder="sender@example.com">
+        </div>
+        <div class="row">
+          <label for="to">To</label>
+          <input id="to" name="To" type="text" placeholder="recipient@example.com" required title="Separate addresses with commas, semicolons, or spaces.">
+        </div>
+        <div class="row">
+          <label for="copy">Copy</label>
+          <input id="copy" name="Copy" type="text" placeholder="Optional recipients" title="Separate addresses with commas, semicolons, or spaces.">
+        </div>
+        <div class="row">
+          <label for="blindCopy">BlindCopy</label>
+          <input id="blindCopy" name="BlindCopy" type="text" placeholder="Optional hidden recipients" title="Separate addresses with commas, semicolons, or spaces.">
+        </div>
+        <div class="row">
+          <label for="title">Title</label>
+          <input id="title" name="Title" type="text" placeholder="Message subject" required>
+        </div>
+        <label for="messageBody">Message</label>
+        <textarea id="messageBody" name="Body" placeholder="Enter your message…" rows="6" required></textarea>
+      </div>
+      <div class="button-area"><button id="sendButton" type="submit">Filter email</button></div>
+      <p id="status" role="status" aria-live="polite"></p>
+    </form>
+    <section id="result" class="result" hidden aria-labelledby="resultTitle">
+      <h2 id="resultTitle">Corrected email</h2>
+      <p>The form above now contains the corrected values.</p>
+      <pre id="resultJson"></pre>
+    </section>
+  </main>
+</body>
+</html>
